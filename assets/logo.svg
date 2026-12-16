@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" font-family="sans-serif">
+  <rect width="240" height="240" rx="28" fill="#c99e67"/>
+  <rect x="14" y="14" width="212" height="212" rx="20" fill="#2e1c33"/>
+  <path d="M14 34 Q44 66 74 34 Q104 66 134 34 Q164 66 194 34 Q212 52 226 34 L226 14 L14 14 Z" fill="#a11f2d"/>
+  <rect x="14" y="14" width="26" height="212" fill="#8c1826"/>
+  <rect x="200" y="14" width="26" height="212" fill="#8c1826"/>
+  <ellipse cx="72" cy="168" rx="20" ry="10" fill="#e67e22" transform="rotate(30 72 168)"/>
+  <ellipse cx="168" cy="168" rx="20" ry="10" fill="#e67e22" transform="rotate(-30 168 168)"/>
+  <path d="M84 208 L84 108 Q84 62 120 62 Q156 62 156 108 L156 208 Z" fill="#e67e22" stroke="#5b3a1e" stroke-width="3"/>
+  <circle cx="104" cy="112" r="7" fill="#2b1a12"/>
+  <circle cx="136" cy="112" r="7" fill="#2b1a12"/>
+  <circle cx="102" cy="110" r="2.4" fill="#ffffff"/>
+  <circle cx="134" cy="110" r="2.4" fill="#ffffff"/>
+  <ellipse cx="92" cy="130" rx="8" ry="5" fill="#ff8c8c"/>
+  <ellipse cx="148" cy="130" rx="8" ry="5" fill="#ff8c8c"/>
+  <path d="M106 128 Q120 144 134 128" fill="none" stroke="#2b1a12" stroke-width="4" stroke-linecap="round"/>
+  <rect x="66" y="196" width="108" height="26" rx="4" fill="#fff6df" stroke="#9a713f" stroke-width="2" transform="rotate(-1.5 120 209)"/>
+  <text x="120" y="214" text-anchor="middle" font-size="16" font-weight="bold" fill="#5b3a1e">ARA 754</text>
+</svg>

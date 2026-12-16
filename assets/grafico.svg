@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="456" viewBox="0 0 820 456" font-family="sans-serif">
+<rect width="820" height="456" fill="#f7ead2"/>
+<text x="410" y="44" text-anchor="middle" font-size="26" font-weight="bold" fill="#5b3a1e">ARA 754 · Mock Server — latência simulada por rota</text>
+<text x="410" y="72" text-anchor="middle" font-size="15" fill="#8a6d4b">demo determinística (2026-12-16) · barra = latência configurada · bolinhas = chamadas no roteiro</text>
+<text x="40" y="117" font-size="15" fill="#5b3a1e">GET /clientes/{id}</text>
+<rect x="300" y="99" width="22" height="20" rx="4" fill="#c0392b"/>
+<text x="330" y="115" font-size="14" fill="#5b3a1e">40 ms</text>
+<circle cx="640" cy="109" r="9" fill="#c0392b" stroke="#fff8ec" stroke-width="2"/>
+<text x="672" y="115" font-size="14" fill="#5b3a1e">1 chamada(s)</text>
+<text x="40" y="173" font-size="15" fill="#5b3a1e">GET /clientes</text>
+<rect x="300" y="155" width="13" height="20" rx="4" fill="#e67e22"/>
+<text x="321" y="171" font-size="14" fill="#5b3a1e">25 ms</text>
+<circle cx="640" cy="165" r="9" fill="#e67e22" stroke="#fff8ec" stroke-width="2"/>
+<text x="672" y="171" font-size="14" fill="#5b3a1e">1 chamada(s)</text>
+<text x="40" y="229" font-size="15" fill="#5b3a1e">POST /pedidos</text>
+<rect x="300" y="211" width="48" height="20" rx="4" fill="#d4a017"/>
+<text x="356" y="227" font-size="14" fill="#5b3a1e">90 ms</text>
+<circle cx="640" cy="221" r="9" fill="#d4a017" stroke="#fff8ec" stroke-width="2"/>
+<circle cx="666" cy="221" r="9" fill="#d4a017" stroke="#fff8ec" stroke-width="2"/>
+<circle cx="692" cy="221" r="9" fill="#d4a017" stroke="#fff8ec" stroke-width="2"/>
+<text x="724" y="227" font-size="14" fill="#5b3a1e">3 chamada(s)</text>
+<text x="40" y="285" font-size="15" fill="#5b3a1e">GET /estoque/{sku}</text>
+<rect x="300" y="267" width="8" height="20" rx="4" fill="#27ae60"/>
+<text x="316" y="283" font-size="14" fill="#5b3a1e">15 ms</text>
+<circle cx="640" cy="277" r="9" fill="#27ae60" stroke="#fff8ec" stroke-width="2"/>
+<text x="672" y="283" font-size="14" fill="#5b3a1e">1 chamada(s)</text>
+<text x="40" y="341" font-size="15" fill="#5b3a1e">GET /relatorio/lento</text>
+<rect x="300" y="323" width="430" height="20" rx="4" fill="#2471a3"/>
+<text x="738" y="339" font-size="14" fill="#5b3a1e">800 ms</text>
+<circle cx="640" cy="333" r="9" fill="#2471a3" stroke="#fff8ec" stroke-width="2"/>
+<text x="672" y="339" font-size="14" fill="#5b3a1e">1 chamada(s)</text>
+<text x="40" y="397" font-size="15" fill="#5b3a1e">GET /manutencao</text>
+<rect x="300" y="379" width="5" height="20" rx="4" fill="#7d3c98"/>
+<text x="313" y="395" font-size="14" fill="#5b3a1e">10 ms</text>
+<circle cx="640" cy="389" r="9" fill="#7d3c98" stroke="#fff8ec" stroke-width="2"/>
+<text x="672" y="395" font-size="14" fill="#5b3a1e">1 chamada(s)</text>
+</svg>
