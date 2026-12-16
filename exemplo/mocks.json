@@ -1,0 +1,144 @@
+{
+  "nome": "loja fictícia da demo",
+  "rotas": [
+    {
+      "nome": "buscar cliente",
+      "metodo": "GET",
+      "caminho": "/clientes/{id}",
+      "status": 200,
+      "latencia_ms": 40,
+      "headers": {
+        "X-Mock-Cenario": "cliente-ok"
+      },
+      "corpo": {
+        "id": "{id}",
+        "nome": "Cliente {id}",
+        "plano": "fictício"
+      }
+    },
+    {
+      "nome": "listar clientes",
+      "metodo": "GET",
+      "caminho": "/clientes",
+      "status": 200,
+      "latencia_ms": 25,
+      "corpo": {
+        "clientes": [
+          {
+            "id": "1",
+            "nome": "Ana (fictícia)"
+          },
+          {
+            "id": "2",
+            "nome": "Beto (fictício)"
+          }
+        ]
+      }
+    },
+    {
+      "nome": "criar pedido (cenários)",
+      "metodo": "POST",
+      "caminho": "/pedidos",
+      "latencia_ms": 90,
+      "cenarios": [
+        {
+          "status": 201,
+          "corpo": {
+            "pedido": "PED-001",
+            "estado": "criado"
+          }
+        },
+        {
+          "status": 201,
+          "corpo": {
+            "pedido": "PED-002",
+            "estado": "criado"
+          }
+        },
+        {
+          "status": 500,
+          "corpo": {
+            "erro": "estoque indisponível (fictício)"
+          }
+        }
+      ]
+    },
+    {
+      "nome": "consultar estoque",
+      "metodo": "GET",
+      "caminho": "/estoque/{sku}",
+      "status": 200,
+      "latencia_ms": 15,
+      "corpo": {
+        "sku": "{sku}",
+        "quantidade": 7
+      }
+    },
+    {
+      "nome": "relatório lento",
+      "metodo": "GET",
+      "caminho": "/relatorio/lento",
+      "status": 200,
+      "latencia_ms": 800,
+      "corpo": {
+        "relatorio": "pronto",
+        "observacao": "latência simulada de 800 ms"
+      }
+    },
+    {
+      "nome": "manutenção programada",
+      "metodo": "GET",
+      "caminho": "/manutencao",
+      "status": 503,
+      "latencia_ms": 10,
+      "headers": {
+        "Retry-After": "120"
+      },
+      "corpo": {
+        "erro": "em manutenção (fictício)"
+      }
+    }
+  ],
+  "roteiro": [
+    {
+      "metodo": "GET",
+      "caminho": "/clientes/42"
+    },
+    {
+      "metodo": "GET",
+      "caminho": "/clientes"
+    },
+    {
+      "metodo": "POST",
+      "caminho": "/pedidos"
+    },
+    {
+      "metodo": "POST",
+      "caminho": "/pedidos"
+    },
+    {
+      "metodo": "POST",
+      "caminho": "/pedidos"
+    },
+    {
+      "metodo": "GET",
+      "caminho": "/estoque/ABC-1"
+    },
+    {
+      "metodo": "GET",
+      "caminho": "/relatorio/lento"
+    },
+    {
+      "metodo": "GET",
+      "caminho": "/manutencao"
+    },
+    {
+      "metodo": "GET",
+      "caminho": "/nao-existe"
+    },
+    {
+      "metodo": "DELETE",
+      "caminho": "/clientes/42"
+    }
+  ]
+}
